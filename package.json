@@ -1,0 +1,12 @@
+{
+  "name": "recycling-ranking-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "generate-candidates.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "candidate_id": 1,
+    "crisis_management_score": "65.00",
+    "crisis_management_feedback": "Sarah Torres shows moderate crisis management capability. With 8 years of experience as a Manufacturing Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "100.00",
+    "sustainability_feedback": "Sarah Torres exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor, Certified Recycling Professional (CRP). Their demonstrated expertise in  positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "90.00",
+    "team_motivation_feedback": "Sarah Torres demonstrates strong team motivation capabilities. As a current Manufacturing Manager, they show clear evidence of leadership competency particularly in Team Leadership. They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 2,
+    "crisis_management_score": "74.00",
+    "crisis_management_feedback": "William Robinson shows moderate crisis management capability. With 3 years of experience as a Waste Operations Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "65.00",
+    "sustainability_feedback": "William Robinson has adequate sustainability awareness for the role. While lacking environmental certifications, their 3 years in Waste Operations Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "55.00",
+    "team_motivation_feedback": "William Robinson's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 3,
+    "crisis_management_score": "70.00",
+    "crisis_management_feedback": "David Taylor shows moderate crisis management capability. With 21 years of experience as a Environmental Coordinator, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "66.00",
+    "sustainability_feedback": "David Taylor has adequate sustainability awareness for the role. While lacking environmental certifications, their 21 years in Environmental Coordinator roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "52.00",
+    "team_motivation_feedback": "David Taylor's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 4,
+    "crisis_management_score": "75.00",
+    "crisis_management_feedback": "Christopher Perez shows moderate crisis management capability. With 18 years of experience as a Shift Supervisor, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "66.00",
+    "sustainability_feedback": "Christopher Perez has adequate sustainability awareness for the role. While lacking environmental certifications, their 18 years in Shift Supervisor roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "79.00",
+    "team_motivation_feedback": "Christopher Perez has moderate team motivation potential. Their management experience, combined with 18 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 5,
+    "crisis_management_score": "74.00",
+    "crisis_management_feedback": "Jessica Walker shows moderate crisis management capability. With 6 years of experience as a Operations Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "60.00",
+    "sustainability_feedback": "Jessica Walker has adequate sustainability awareness for the role. While lacking environmental certifications, their 6 years in Operations Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "67.00",
+    "team_motivation_feedback": "Jessica Walker has moderate team motivation potential. Their management experience, combined with 6 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 6,
+    "crisis_management_score": "72.00",
+    "crisis_management_feedback": "Joshua Thomas shows moderate crisis management capability. With 22 years of experience as a Process Engineer, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "95.00",
+    "sustainability_feedback": "Joshua Thomas exhibits excellent sustainability knowledge with relevant certifications including . Their demonstrated expertise in Sustainability Planning positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "65.00",
+    "team_motivation_feedback": "Joshua Thomas has moderate team motivation potential. While not currently in a senior leadership role, combined with 22 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 7,
+    "crisis_management_score": "52.00",
+    "crisis_management_feedback": "Andrew Taylor's crisis management skills appear limited given their 4 years of experience. Lack of safety certifications and position as Quality Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "77.00",
+    "sustainability_feedback": "Andrew Taylor has adequate sustainability awareness for the role. While lacking environmental certifications, their 4 years in Quality Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "58.00",
+    "team_motivation_feedback": "Andrew Taylor's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 8,
+    "crisis_management_score": "89.00",
+    "crisis_management_feedback": "Paul Williams demonstrates strong crisis management potential with 20 years of experience. Their certifications in Certified Safety Professional (CSP) and Lean Six Sigma Green Belt and skills in Lean Manufacturing and Equipment Maintenance indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "94.00",
+    "sustainability_feedback": "Paul Williams exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor. Their demonstrated expertise in environmental compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "89.00",
+    "team_motivation_feedback": "Paul Williams demonstrates strong team motivation capabilities. As a current Manufacturing Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 9,
+    "crisis_management_score": "74.00",
+    "crisis_management_feedback": "Michael Williams shows moderate crisis management capability. With 14 years of experience as a Quality Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "83.00",
+    "sustainability_feedback": "Michael Williams exhibits excellent sustainability knowledge with relevant certifications including Certified Recycling Professional (CRP). Their demonstrated expertise in environmental compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "92.00",
+    "team_motivation_feedback": "Michael Williams demonstrates strong team motivation capabilities. As a current Quality Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 10,
+    "crisis_management_score": "81.00",
+    "crisis_management_feedback": "Donald Lopez demonstrates strong crisis management potential with 14 years of experience. Their certifications in Certified Production Technician (CPT) and OSHA 30-Hour General Industry and skills in Inventory Management and Environmental Compliance indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "92.00",
+    "sustainability_feedback": "Donald Lopez exhibits excellent sustainability knowledge with relevant certifications including . Their demonstrated expertise in Environmental Compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "97.00",
+    "team_motivation_feedback": "Donald Lopez demonstrates strong team motivation capabilities. As a current Recycling Facility Manager, they show clear evidence of leadership competency particularly in Team Leadership. They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 11,
+    "crisis_management_score": "89.00",
+    "crisis_management_feedback": "Mary Johnson demonstrates strong crisis management potential with 12 years of experience. Their certifications in OSHA 30-Hour General Industry and ISO 14001 Lead Auditor and skills in Quality Control and Team Leadership indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "91.00",
+    "sustainability_feedback": "Mary Johnson exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor. Their demonstrated expertise in environmental compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "62.00",
+    "team_motivation_feedback": "Mary Johnson has moderate team motivation potential. While not currently in a senior leadership role, combined with 12 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 12,
+    "crisis_management_score": "50.00",
+    "crisis_management_feedback": "Steven Lee's crisis management skills appear limited given their 6 years of experience. Lack of safety certifications and position as Environmental Coordinator suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "49.00",
+    "sustainability_feedback": "Steven Lee's sustainability knowledge appears limited. Despite their background, they may need substantial professional development to effectively manage ISO 14001 compliance, implement circular economy initiatives, or achieve ambitious material recovery targets. Consider pairing with an environmental specialist initially.",
+    "team_motivation_score": "43.00",
+    "team_motivation_feedback": "Steven Lee's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 13,
+    "crisis_management_score": "52.00",
+    "crisis_management_feedback": "Susan Nguyen's crisis management skills appear limited given their 7 years of experience. Their current certifications and position as Manufacturing Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "86.00",
+    "sustainability_feedback": "Susan Nguyen exhibits excellent sustainability knowledge with relevant certifications including Certified Recycling Professional (CRP). Their demonstrated expertise in  positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "67.00",
+    "team_motivation_feedback": "Susan Nguyen has moderate team motivation potential. Their management experience, combined with 7 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 14,
+    "crisis_management_score": "67.00",
+    "crisis_management_feedback": "Linda Miller shows moderate crisis management capability. With 18 years of experience as a Plant Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "100.00",
+    "sustainability_feedback": "Linda Miller exhibits excellent sustainability knowledge with relevant certifications including Certified Recycling Professional (CRP), ISO 14001 Lead Auditor. Their demonstrated expertise in Sustainability Planning positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "75.00",
+    "team_motivation_feedback": "Linda Miller has moderate team motivation potential. Their management experience, combined with 18 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 15,
+    "crisis_management_score": "85.00",
+    "crisis_management_feedback": "Michael Torres demonstrates strong crisis management potential with 20 years of experience. Their certifications in OSHA 30-Hour General Industry and Lean Six Sigma Black Belt and skills in Process Optimization and Supply Chain Management indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "60.00",
+    "sustainability_feedback": "Michael Torres has adequate sustainability awareness for the role. While lacking environmental certifications, their 20 years in Process Engineer roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "64.00",
+    "team_motivation_feedback": "Michael Torres has moderate team motivation potential. While not currently in a senior leadership role, combined with 20 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 16,
+    "crisis_management_score": "52.00",
+    "crisis_management_feedback": "Michelle Clark's crisis management skills appear limited given their 5 years of experience. Their current certifications and position as Operations Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "73.00",
+    "sustainability_feedback": "Michelle Clark has adequate sustainability awareness for the role. Their certifications provide a foundation, their 5 years in Operations Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "67.00",
+    "team_motivation_feedback": "Michelle Clark has moderate team motivation potential. Their management experience, combined with 5 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 17,
+    "crisis_management_score": "61.00",
+    "crisis_management_feedback": "Christopher Wilson shows moderate crisis management capability. With 25 years of experience as a Manufacturing Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "87.00",
+    "sustainability_feedback": "Christopher Wilson exhibits excellent sustainability knowledge with relevant certifications including . Their demonstrated expertise in  positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "89.00",
+    "team_motivation_feedback": "Christopher Wilson demonstrates strong team motivation capabilities. As a current Manufacturing Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 18,
+    "crisis_management_score": "75.00",
+    "crisis_management_feedback": "Joseph Thompson shows moderate crisis management capability. With 10 years of experience as a Production Supervisor, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "65.00",
+    "sustainability_feedback": "Joseph Thompson has adequate sustainability awareness for the role. While lacking environmental certifications, their 10 years in Production Supervisor roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "73.00",
+    "team_motivation_feedback": "Joseph Thompson has moderate team motivation potential. Their management experience, combined with 10 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 19,
+    "crisis_management_score": "65.00",
+    "crisis_management_feedback": "Joseph Harris shows moderate crisis management capability. With 24 years of experience as a Process Engineer, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "100.00",
+    "sustainability_feedback": "Joseph Harris exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor, Certified Recycling Professional (CRP). Their demonstrated expertise in Sustainability Planning positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "75.00",
+    "team_motivation_feedback": "Joseph Harris has moderate team motivation potential. While not currently in a senior leadership role, combined with 24 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 20,
+    "crisis_management_score": "55.00",
+    "crisis_management_feedback": "Michelle Gonzalez's crisis management skills appear limited given their 7 years of experience. Their current certifications and position as Environmental Coordinator suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "55.00",
+    "sustainability_feedback": "Michelle Gonzalez's sustainability knowledge appears limited. Without environmental certifications or sustainability-focused skills, they may need substantial professional development to effectively manage ISO 14001 compliance, implement circular economy initiatives, or achieve ambitious material recovery targets. Consider pairing with an environmental specialist initially.",
+    "team_motivation_score": "74.00",
+    "team_motivation_feedback": "Michelle Gonzalez has moderate team motivation potential. While not currently in a senior leadership role, combined with 7 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 21,
+    "crisis_management_score": "76.00",
+    "crisis_management_feedback": "Mary Hill shows moderate crisis management capability. With 17 years of experience as a Environmental Coordinator, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "79.00",
+    "sustainability_feedback": "Mary Hill has adequate sustainability awareness for the role. Their certifications provide a foundation, their 17 years in Environmental Coordinator roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "73.00",
+    "team_motivation_feedback": "Mary Hill has moderate team motivation potential. While not currently in a senior leadership role, combined with 17 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 22,
+    "crisis_management_score": "73.00",
+    "crisis_management_feedback": "Mary Thompson shows moderate crisis management capability. With 21 years of experience as a Environmental Coordinator, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "57.00",
+    "sustainability_feedback": "Mary Thompson's sustainability knowledge appears limited. Without environmental certifications or sustainability-focused skills, they may need substantial professional development to effectively manage ISO 14001 compliance, implement circular economy initiatives, or achieve ambitious material recovery targets. Consider pairing with an environmental specialist initially.",
+    "team_motivation_score": "67.00",
+    "team_motivation_feedback": "Mary Thompson has moderate team motivation potential. While not currently in a senior leadership role, combined with 21 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 23,
+    "crisis_management_score": "82.00",
+    "crisis_management_feedback": "Steven Hernandez demonstrates strong crisis management potential with 23 years of experience. Their certifications in Certified Recycling Professional (CRP) and Certified Hazardous Materials Manager (CHMM) and skills in Six Sigma and Equipment Maintenance indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "88.00",
+    "sustainability_feedback": "Steven Hernandez exhibits excellent sustainability knowledge with relevant certifications including Certified Recycling Professional (CRP). Their demonstrated expertise in  positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "80.00",
+    "team_motivation_feedback": "Steven Hernandez demonstrates strong team motivation capabilities. As a current Shift Supervisor, they show clear evidence of leadership competency particularly in Team Leadership. They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 24,
+    "crisis_management_score": "67.00",
+    "crisis_management_feedback": "Margaret Williams shows moderate crisis management capability. With 6 years of experience as a Operations Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "39.00",
+    "sustainability_feedback": "Margaret Williams's sustainability knowledge appears limited. Without environmental certifications or sustainability-focused skills, they may need substantial professional development to effectively manage ISO 14001 compliance, implement circular economy initiatives, or achieve ambitious material recovery targets. Consider pairing with an environmental specialist initially.",
+    "team_motivation_score": "66.00",
+    "team_motivation_feedback": "Margaret Williams has moderate team motivation potential. Their management experience, combined with 6 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 25,
+    "crisis_management_score": "85.00",
+    "crisis_management_feedback": "Elizabeth Walker demonstrates strong crisis management potential with 20 years of experience. Their certifications in Project Management Professional (PMP) and Certified Safety Professional (CSP) and skills in Quality Control and Inventory Management indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "65.00",
+    "sustainability_feedback": "Elizabeth Walker has adequate sustainability awareness for the role. While lacking environmental certifications, their 20 years in Quality Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "79.00",
+    "team_motivation_feedback": "Elizabeth Walker has moderate team motivation potential. Their management experience, combined with 20 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 26,
+    "crisis_management_score": "45.00",
+    "crisis_management_feedback": "Jessica Hill's crisis management skills appear limited given their 3 years of experience. Their current certifications and position as Recycling Facility Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "62.00",
+    "sustainability_feedback": "Jessica Hill has adequate sustainability awareness for the role. While lacking environmental certifications, their 3 years in Recycling Facility Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "53.00",
+    "team_motivation_feedback": "Jessica Hill's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 27,
+    "crisis_management_score": "52.00",
+    "crisis_management_feedback": "Susan Clark's crisis management skills appear limited given their 5 years of experience. Their current certifications and position as Senior Production Lead suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "71.00",
+    "sustainability_feedback": "Susan Clark has adequate sustainability awareness for the role. Their certifications provide a foundation, their 5 years in Senior Production Lead roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "43.00",
+    "team_motivation_feedback": "Susan Clark's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 28,
+    "crisis_management_score": "55.00",
+    "crisis_management_feedback": "Jessica Anderson's crisis management skills appear limited given their 8 years of experience. Their current certifications and position as Manufacturing Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "89.00",
+    "sustainability_feedback": "Jessica Anderson exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor. Their demonstrated expertise in Environmental Compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "79.00",
+    "team_motivation_feedback": "Jessica Anderson has moderate team motivation potential. Their management experience, combined with 8 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 29,
+    "crisis_management_score": "75.00",
+    "crisis_management_feedback": "Ashley Rodriguez shows moderate crisis management capability. With 17 years of experience as a Process Engineer, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "86.00",
+    "sustainability_feedback": "Ashley Rodriguez exhibits excellent sustainability knowledge with relevant certifications including . Their demonstrated expertise in Sustainability Planning positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "85.00",
+    "team_motivation_feedback": "Ashley Rodriguez demonstrates strong team motivation capabilities. With 17 years of experience, they show clear evidence of leadership competency particularly in Team Leadership. They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 30,
+    "crisis_management_score": "66.00",
+    "crisis_management_feedback": "Sandra Smith shows moderate crisis management capability. With 7 years of experience as a Manufacturing Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "93.00",
+    "sustainability_feedback": "Sandra Smith exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor. Their demonstrated expertise in environmental compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "69.00",
+    "team_motivation_feedback": "Sandra Smith has moderate team motivation potential. Their management experience, combined with 7 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 31,
+    "crisis_management_score": "66.00",
+    "crisis_management_feedback": "David Miller shows moderate crisis management capability. With 5 years of experience as a Manufacturing Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "83.00",
+    "sustainability_feedback": "David Miller exhibits excellent sustainability knowledge with relevant certifications including ISO 14001 Lead Auditor. Their demonstrated expertise in Sustainability Planning positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "84.00",
+    "team_motivation_feedback": "David Miller demonstrates strong team motivation capabilities. As a current Manufacturing Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 32,
+    "crisis_management_score": "82.00",
+    "crisis_management_feedback": "Anthony Williams demonstrates strong crisis management potential with 23 years of experience. Their certifications in Certified Production Technician (CPT) and OSHA 30-Hour General Industry and skills in Data Analysis and Inventory Management indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "77.00",
+    "sustainability_feedback": "Anthony Williams has adequate sustainability awareness for the role. Their certifications provide a foundation, their 23 years in Manufacturing Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "78.00",
+    "team_motivation_feedback": "Anthony Williams has moderate team motivation potential. Their management experience, combined with 23 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 33,
+    "crisis_management_score": "71.00",
+    "crisis_management_feedback": "Richard Smith shows moderate crisis management capability. With 13 years of experience as a Production Supervisor, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "76.00",
+    "sustainability_feedback": "Richard Smith has adequate sustainability awareness for the role. Their certifications provide a foundation, their 13 years in Production Supervisor roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "74.00",
+    "team_motivation_feedback": "Richard Smith has moderate team motivation potential. Their management experience, combined with 13 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 34,
+    "crisis_management_score": "63.00",
+    "crisis_management_feedback": "Emily Thompson shows moderate crisis management capability. With 5 years of experience as a Production Supervisor, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "60.00",
+    "sustainability_feedback": "Emily Thompson has adequate sustainability awareness for the role. While lacking environmental certifications, their 5 years in Production Supervisor roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "59.00",
+    "team_motivation_feedback": "Emily Thompson's team motivation skills require development. Despite their background, they may find it challenging to lead 25-30 employees across shifts, especially in a high-turnover environment. Recommend comprehensive leadership training, mentorship from experienced plant managers, and a phased approach to increasing their team management responsibilities."
+  },
+  {
+    "candidate_id": 35,
+    "crisis_management_score": "77.00",
+    "crisis_management_feedback": "Andrew Thompson shows moderate crisis management capability. With 5 years of experience as a Quality Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their operational experience provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "66.00",
+    "sustainability_feedback": "Andrew Thompson has adequate sustainability awareness for the role. While lacking environmental certifications, their 5 years in Quality Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "72.00",
+    "team_motivation_feedback": "Andrew Thompson has moderate team motivation potential. Their management experience, combined with 5 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 36,
+    "crisis_management_score": "61.00",
+    "crisis_management_feedback": "Sarah Lewis shows moderate crisis management capability. With 6 years of experience as a Recycling Facility Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "60.00",
+    "sustainability_feedback": "Sarah Lewis has adequate sustainability awareness for the role. While lacking environmental certifications, their 6 years in Recycling Facility Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "75.00",
+    "team_motivation_feedback": "Sarah Lewis has moderate team motivation potential. Their management experience, combined with 6 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 37,
+    "crisis_management_score": "42.00",
+    "crisis_management_feedback": "Thomas Young's crisis management skills appear limited given their 3 years of experience. Their current certifications and position as Production Supervisor suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "68.00",
+    "sustainability_feedback": "Thomas Young has adequate sustainability awareness for the role. While lacking environmental certifications, their 3 years in Production Supervisor roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "75.00",
+    "team_motivation_feedback": "Thomas Young has moderate team motivation potential. Their management experience, combined with 3 years in the industry, provides a foundation for motivating frontline teams. They may need coaching on conflict resolution between shifts and implementing structured recognition programs to address the 30% turnover rate effectively."
+  },
+  {
+    "candidate_id": 38,
+    "crisis_management_score": "54.00",
+    "crisis_management_feedback": "Thomas Jones's crisis management skills appear limited given their 6 years of experience. Their current certifications and position as Manufacturing Manager suggest they may struggle with complex emergency scenarios. Additional training in OSHA protocols, hazmat response, and crisis communication would be beneficial before handling high-stakes situations independently.",
+    "sustainability_score": "78.00",
+    "sustainability_feedback": "Thomas Jones has adequate sustainability awareness for the role. While lacking environmental certifications, their 6 years in Manufacturing Manager roles likely exposed them to regulatory compliance and waste reduction practices. Further training in circular economy principles and advanced recycling technologies would strengthen their capabilities.",
+    "team_motivation_score": "83.00",
+    "team_motivation_feedback": "Thomas Jones demonstrates strong team motivation capabilities. As a current Manufacturing Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 39,
+    "crisis_management_score": "79.00",
+    "crisis_management_feedback": "Daniel Clark shows moderate crisis management capability. With 15 years of experience as a Recycling Facility Manager, they have foundational knowledge but may need additional training in hazmat protocols and emergency response. Their safety management background provides a reasonable baseline for handling production disruptions.",
+    "sustainability_score": "81.00",
+    "sustainability_feedback": "Daniel Clark exhibits excellent sustainability knowledge with a PhD degree. Their demonstrated expertise in Environmental Compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "85.00",
+    "team_motivation_feedback": "Daniel Clark demonstrates strong team motivation capabilities. As a current Recycling Facility Manager, they show clear evidence of leadership competency . They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  },
+  {
+    "candidate_id": 40,
+    "crisis_management_score": "80.00",
+    "crisis_management_feedback": "Robert Martin demonstrates strong crisis management potential with 20 years of experience. Their certifications in Lean Six Sigma Black Belt and Certified Hazardous Materials Manager (CHMM) and skills in Regulatory Compliance and Team Leadership indicate solid preparation for handling emergency scenarios. They would likely prioritize safety protocols and coordinate effectively across teams during critical incidents.",
+    "sustainability_score": "83.00",
+    "sustainability_feedback": "Robert Martin exhibits excellent sustainability knowledge with relevant certifications including . Their demonstrated expertise in environmental compliance positions them well to drive the facility toward zero-waste goals and improve material recovery rates significantly.",
+    "team_motivation_score": "100.00",
+    "team_motivation_feedback": "Robert Martin demonstrates strong team motivation capabilities. As a current Quality Manager, they show clear evidence of leadership competency particularly in Team Leadership. They would likely excel at rebuilding morale, reducing turnover through employee development programs, and creating a positive safety culture across multiple shifts."
+  }
+]
