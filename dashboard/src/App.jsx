@@ -21,6 +21,7 @@ import {
   Tabs,
   RingProgress,
   SimpleGrid,
+  Button,
 } from '@mantine/core';
 import {
   IconTrophy,
@@ -37,6 +38,7 @@ import {
   IconMapPin,
   IconMail,
   IconPhone,
+  IconShare,
 } from '@tabler/icons-react';
 
 // Mock data - Replace with actual API calls
@@ -259,11 +261,18 @@ function App() {
                   <Title order={3} mb="lg">
                     Skills Performance Heatmap
                   </Title>
-                  <Table>
+                  <Table style={{ tableLayout: 'fixed', width: '100%' }}>
+                    <colgroup>
+                      <col style={{ width: '90px' }} />
+                      <col style={{ width: '240px' }} />
+                      <col style={{ width: '200px' }} />
+                      <col style={{ width: '200px' }} />
+                      <col style={{ width: '200px' }} />
+                    </colgroup>
                     <thead>
                       <tr>
-                        <th>Rank</th>
-                        <th>Candidate</th>
+                        <th style={{ width: '90px', textAlign: 'left', padding: '8px 12px' }}>Rank</th>
+                        <th style={{ width: '240px', textAlign: 'left', padding: '8px 12px' }}>Candidate</th>
                         <th style={{ width: '200px' }}>Crisis Management</th>
                         <th style={{ width: '200px' }}>Sustainability</th>
                         <th style={{ width: '200px' }}>Team Motivation</th>
@@ -272,9 +281,9 @@ function App() {
                     <tbody>
                       {topCandidates.map(candidate => (
                         <tr key={candidate.id}>
-                          <td>#{candidate.rank}</td>
-                          <td>
-                            <Text size="sm" weight={500}>
+                          <td style={{ width: '90px', padding: '8px 12px' }}>#{candidate.rank}</td>
+                          <td style={{ width: '240px', padding: '8px 12px' }}>
+                            <Text size="sm" weight={500} style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                               {candidate.name}
                             </Text>
                           </td>
@@ -375,6 +384,41 @@ function HeatmapCell({ score, icon }) {
 function CandidateCard({ candidate, detailed = false }) {
   const skills = JSON.parse(candidate.skills);
   const certifications = JSON.parse(candidate.certifications);
+
+  const handleShare = async () => {
+    const shareText = `Candidate: ${candidate.name}
+Rank: #${candidate.rank} • Tier ${candidate.tier}
+Role: ${candidate.current_position}
+Location: ${candidate.location}
+Scores — Crisis: ${parseFloat(candidate.evaluation?.crisis_management_score || 0).toFixed(0)}%, Sustainability: ${parseFloat(candidate.evaluation?.sustainability_score || 0).toFixed(0)}%, Team: ${parseFloat(candidate.evaluation?.team_motivation_score || 0).toFixed(0)}%
+Contact: ${candidate.email}`;
+
+    const shareData = {
+      title: 'Candidate Recommendation',
+      text: shareText,
+    };
+
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(shareText);
+        alert('Candidate details copied to clipboard.');
+      } else {
+        // Very old browsers fallback
+        const textarea = document.createElement('textarea');
+        textarea.value = shareText;
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        alert('Candidate details copied to clipboard.');
+      }
+    } catch (e) {
+      console.error('Share failed', e);
+      alert('Unable to share at this time.');
+    }
+  };
 
   return (
     <Card shadow="md" p="lg" radius="md" withBorder>
@@ -514,6 +558,14 @@ function CandidateCard({ candidate, detailed = false }) {
           )}
         </>
       )}
+      <Group justify="flex-end" mt="md">
+        <Button variant="light" onClick={handleShare}>
+          <Group spacing={6}>
+            <IconShare size={16} />
+            <span>Share Candidate</span>
+          </Group>
+        </Button>
+      </Group>
     </Card>
   );
 }
